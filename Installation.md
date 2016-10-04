@@ -14,6 +14,7 @@ Set up Solr:
   * Replace any ``enwiki``'s with ``nlwiki``.
   * When starting the server, execute the following command from within the ``solr`` subdirectory:<br/>
 ``bin/solr start -s example/nlwiki -m 2g`` (the last option indicates the maximum amount of memory (2GB in this case) to allocate to the process).
+  * For the importing, open [http://localhost:8983/solr/](http://localhost:8983/solr/), select the ``nlwiki`` core, go to the ``Dataimport`` tab, select ``doc`` from the ``Entity`` dropdown menu, and click ``Execute``.
 
 ## Apache Jena Fuseki
 For DBpedia entries.
