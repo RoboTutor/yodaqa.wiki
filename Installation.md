@@ -1,5 +1,8 @@
 # Installation instructions
 
+This page contains instructions for installing and setting up YodaQA and all required libraries.<br/>
+All work done for the RoboTutor project lives in the ``dutch`` branch.
+
 ## YodaQA
 See the [installation instructions](https://github.com/RoboTutor/yodaqa#installation-instructions) in the original repository.
 ## Apache Solr
