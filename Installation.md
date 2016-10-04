@@ -25,5 +25,10 @@ For checking whether DBpedia entries exist for a given label.
 
 ## Open Dutch Wordnet
 For word similarity checking.
+
+* Clone the [OpenDutchWordnet](https://github.com/cltl/OpenDutchWordnet) repository.
+
 ## Alpino parser
 For analyzing Dutch sentences.
+
+* Download the [Alpino parser](http://www.let.rug.nl/vannoord/alp/Alpino/versions/binary/).
