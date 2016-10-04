@@ -20,6 +20,9 @@ Set up Solr:
 For DBpedia entries.
 ## Label lookup service
 For checking whether DBpedia entries exist for a given label.
+
+* Follow the [instructions](https://github.com/brmson/label-lookup#setup) in the original repository, but change the input data indicated there according to the DBpedia dump used to set up Jena.
+
 ## Open Dutch Wordnet
 For word similarity checking.
 ## Alpino parser
