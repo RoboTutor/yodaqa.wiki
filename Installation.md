@@ -12,7 +12,7 @@ The dump named ``nlwiki-*-pages.articles.xml.bz2`` should be used.
 * Follow the remaining [instructions](https://github.com/brmson/yodaqa/tree/master/data/enwiki#plaintext-wikipedia) in the original repository.
 
 Set up Solr:
-* Download and extract [Solr](http://archive.apache.org/dist/lucene/solr/) (the version used in the project is 6.0.0).
+* Download and extract [Solr](http://archive.apache.org/dist/lucene/solr/) (the version used in this project is 6.0.0).
 * Follow the remaining [instructions](https://github.com/brmson/yodaqa/tree/master/data/enwiki#solr-import) in the original repository, **BUT**:
   * Replace any ``enwiki``'s with ``nlwiki``.
   * When starting the server, execute the following command from within the ``solr`` subdirectory:<br/>
@@ -20,7 +20,17 @@ Set up Solr:
   * For the importing, open [http://localhost:8983/solr/](http://localhost:8983/solr/), select the ``nlwiki`` core, go to the ``Dataimport`` tab, select ``doc`` from the ``Entity`` dropdown menu, and click ``Execute``.
 
 ## Apache Jena Fuseki
-For DBpedia entries.
+For DBpedia entries. The dump version used in this project is 2016-04.
+
+First download the DBpedia dumps according to these [instructions](https://github.com/brmson/yodaqa/tree/d/seznam/data/dbpedia#download-data-files), taking care to:
+* replace the ``2015-10`` with the desired version, and
+* replace ``cs`` in the URLs with ``nl``.
+
+Next, set up Jena as the RDF database by following the next set of [instructions](https://github.com/brmson/yodaqa/tree/d/seznam/data/dbpedia#set-up-rdf-database). The versions used in this project are Apache Jena 3.1.0 and Apache Jena Fuseki 2.4.0.<br/>
+An important note is that, for starting the Fuseki server, the path to the ``db`` folder (created when setting up the Jena database) needs to be specified for the ``--loc`` option.<br/>
+The command, when executed within the Jena Fuseki folder, therefore becomes:<br/>
+``./fuseki-server --port 3031 --loc ../apache-jena-3.1.0/bin/db/ dbpedia``.
+
 ## Label lookup service
 For checking whether DBpedia entries exist for a given label.
 
