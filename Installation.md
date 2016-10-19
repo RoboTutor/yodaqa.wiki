@@ -26,8 +26,10 @@ First download the DBpedia dumps according to these [instructions](https://githu
 * replace the ``2015-10`` with the desired version, and
 * replace ``cs`` in the URLs with ``nl``.
 
-Next, set up Jena as the RDF database by following the next set of [instructions](https://github.com/brmson/yodaqa/tree/d/seznam/data/dbpedia#set-up-rdf-database). The versions used in this project are Apache Jena 3.1.0 and Apache Jena Fuseki 2.4.0.<br/>
-An important note is that, for starting the Fuseki server, the path to the ``db`` folder (created when setting up the Jena database) needs to be specified for the ``--loc`` option.<br/>
+Next, set up Jena as the RDF database by following the next set of [instructions](https://github.com/brmson/yodaqa/tree/d/seznam/data/dbpedia#set-up-rdf-database).<br/>
+The versions used in this project are Apache Jena 3.1.0 and Apache Jena Fuseki 2.4.0.
+The original instructions still hold true for these versions, apart from a small change when starting the Fuseki server.
+When starting the server, the path to the ``db`` folder (created when setting up the Jena database) needs to be specified for the ``--loc`` option.<br/>
 The command, when executed within the Jena Fuseki folder, therefore becomes:<br/>
 ``./fuseki-server --port 3031 --loc ../apache-jena-3.1.0/bin/db/ dbpedia``.
 
