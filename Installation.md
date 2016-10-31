@@ -20,7 +20,7 @@ Set up Solr:
   * For the importing, open [http://localhost:8983/solr/](http://localhost:8983/solr/), select the ``nlwiki`` core, go to the ``Dataimport`` tab, select ``doc`` from the ``Entity`` dropdown menu, and click ``Execute``.
 
 ## Apache Jena Fuseki
-For DBpedia entries. The dump version used in this project is 2016-04.
+For DBpedia entries. The dump version used in this project is **2016-04**.
 
 First download the DBpedia dumps according to these [instructions](https://github.com/brmson/yodaqa/tree/d/seznam/data/dbpedia#download-data-files), taking care to:
 * replace the ``2015-10`` with the desired version, and
@@ -42,8 +42,19 @@ For checking whether DBpedia entries exist for a given label.
 For word similarity checking.
 
 * Clone the [OpenDutchWordnet](https://github.com/cltl/OpenDutchWordnet) repository.
+* Extract the ``odwn_orbn_gwg-LMF_1.3.xml.gz`` file in the ``resources/odwn`` directory.
+* Create an environment variable ``ODWN_RESOURCES`` containing the path to the extracted XML file.<br/>
+If you extracted it to the same folder as the archive, for example, add the following to your ``.bashrc`` file:<br/>
+```
+export ODWN_RESOURCES="/path/to/OpenDutchWordnet/resources/odwn/"
+```
 
 ## Alpino parser
 For analyzing Dutch sentences.
 
-* Download the [Alpino parser](http://www.let.rug.nl/vannoord/alp/Alpino/versions/binary/).
+* Download and extract the [Alpino parser](http://www.let.rug.nl/vannoord/alp/Alpino/versions/binary/).
+* Create an environment variable ``ALPINO_HOME`` containing the path to the Alpino folder in your ``.bashrc`` file.
+For example:<br/>
+```
+export ALPINO_HOME="/path/to/Alpino"
+```
