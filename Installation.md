@@ -5,11 +5,11 @@ All work done for the RoboTutor project lives in the ``dutch`` branch.
 
 Six installations need to be carried out:
 * [YodaQA](#yodaqa)
-* [Apache Solr](#solr)
-* [Apache Jena Fuseki](#jena-fuseki)
-* [Label lookup service](#label-lookup)
-* [Open Dutch Wordnet](#odwn)
-* [Alpino](#alpino)
+* [Apache Solr](#apache-solr)
+* [Apache Jena Fuseki](#apache-jena-fuseki)
+* [Label lookup service](#label-lookup-service)
+* [Open Dutch Wordnet](#open-dutch-wordnet)
+* [Alpino](#alpino-parser)
 
 ## YodaQA
 * Clone the repository and switch to the ``dutch`` branch:<br/>
