@@ -5,7 +5,7 @@ All work done for the RoboTutor project lives in the ``dutch`` branch.
 
 Five installations need to be carried out:
 * [YodaQA](#yodaqa)
-* [Apache Solr](#solr)
+* [Apache Solr](solr)
 * [Apache Jena Fuseki](#jena-fuseki)
 * [Label lookup service](#label-lookup)
 * [Open Dutch Wordnet](#odwn)
