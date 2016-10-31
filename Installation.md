@@ -11,7 +11,7 @@ Six installations need to be carried out:
 * [Open Dutch Wordnet](#odwn)
 * [Alpino](#alpino)
 
-## [YodaQA](#yodaqa)
+## YodaQA
 * Clone the repository and switch to the ``dutch`` branch:<br/>
 ```
 git clone https://github.com/RoboTutor/yodaqa.git
