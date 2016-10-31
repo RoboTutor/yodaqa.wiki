@@ -4,7 +4,13 @@ This page contains instructions for installing and setting up YodaQA and all req
 All work done for the RoboTutor project lives in the ``dutch`` branch.
 
 ## YodaQA
-See the [installation instructions](https://github.com/RoboTutor/yodaqa#installation-instructions) in the original repository.
+* Clone the repository and switch to the ``dutch`` branch:<br/>
+```
+git clone https://github.com/RoboTutor/yodaqa.git
+git checkout dutch
+```
+* Follow the [installation instructions](https://github.com/RoboTutor/yodaqa#installation-instructions) in the original repository.
+
 ## Apache Solr
 Download and process the Wikipedia articles:
 * Download a Dutch Wikipedia dump from [nlwiki](https://dumps.wikimedia.org/nlwiki/) (the version used in this project is 20160501).<br/>
