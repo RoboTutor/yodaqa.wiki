@@ -4,7 +4,7 @@ This page contains instructions for installing and setting up YodaQA and all req
 All work done for the RoboTutor project lives in the ``dutch`` branch.
 
 Five installations need to be carried out:
-* [YodaQA](yodaqa)
+* [YodaQA](#yodaqa)
 * [Apache Solr]()
 * [Apache Jena Fuseki]()
 * [Label lookup service]()
